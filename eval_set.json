@@ -1,0 +1,77 @@
+[
+  {
+    "question": "What is the date of birth of Atharv Ahuja?",
+    "source": "keip108.pdf",
+    "page": 15
+  },
+  {
+    "question": "Which organizations collaborated to recommend steps for donors and humanitarian groups to minimize risks when sharing sensitive data?",
+    "source": "08036c5a50a93da84c5c45ba468c58159d75281e.pdf",
+    "page": 4
+  },
+  {
+    "question": "What does data responsibility entail for donors and humanitarian organizations?",
+    "source": "08036c5a50a93da84c5c45ba468c58159d75281e.pdf",
+    "page": 1
+  },
+  {
+    "question": "How do you write a SQL query to retrieve employee records while excluding specific departments like D01 and D02?",
+    "source": "keip108.pdf",
+    "page": 21
+  },
+  {
+    "question": "What key risk factors should ideally be included in an incident notification?",
+    "source": "0e21835a42a6df2405496f62647058ff855743c1.pdf",
+    "page": 4
+  },
+  {
+    "question": "How can the absence of data collection guidelines lead to physical harm for vulnerable beneficiaries in the humanitarian sector?",
+    "source": "0e21835a42a6df2405496f62647058ff855743c1.pdf",
+    "page": 2
+  },
+  {
+    "question": "How does the International Organization for Standardization (ISO) define a critical incident in ISO Standard 27000?",
+    "source": "0e21835a42a6df2405496f62647058ff855743c1.pdf",
+    "page": 2
+  },
+  {
+    "question": "What principle dictates that data must only be collected for specified, explicit, and legitimate purposes?",
+    "source": "08036c5a50a93da84c5c45ba468c58159d75281e.pdf",
+    "page": 4
+  },
+  {
+    "question": "Why might donors and humanitarian organizations use data to verify their compliance with counter-terrorism and anti-fraud regulations?",
+    "source": "08036c5a50a93da84c5c45ba468c58159d75281e.pdf",
+    "page": 3
+  },
+  {
+    "question": "How can you prevent duplicate rows from appearing in the output of a MySQL query?",
+    "source": "keip108.pdf",
+    "page": 18
+  },
+  {
+    "question": "What does the asterisk symbol (*) represent in a SQL select query according to the database textbook exercises?",
+    "source": "keip108.pdf",
+    "page": 28
+  },
+  {
+    "question": "What SQL command is used to permanently remove a table or a database from a system?",
+    "source": "keip108.pdf",
+    "page": 11
+  },
+  {
+    "question": "What factors contribute to smaller and local NGOs being deterred from seeking funding?",
+    "source": "08036c5a50a93da84c5c45ba468c58159d75281e.pdf",
+    "page": 3
+  },
+  {
+    "question": "What format is used to store dates in the STUDENT table?",
+    "source": "keip108.pdf",
+    "page": 13
+  },
+  {
+    "question": "What data type and maximum length are appropriate for storing a student's name in a database table?",
+    "source": "keip108.pdf",
+    "page": 6
+  }
+]

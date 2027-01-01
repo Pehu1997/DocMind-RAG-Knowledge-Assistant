@@ -1,0 +1,6 @@
+google-genai
+chromadb
+pypdf
+streamlit
+python-dotenv
+rank-bm25
