@@ -24,3 +24,6 @@ Python, Gemini API, ChromaDB, Streamlit
 3. Put PDFs in the data folder
 4. python embed_store.py
 5. streamlit run app.py
+
+## App link
+https://docmind-rag-knowledge-assistant-9a849r5nzds9cappdmxahe8.streamlit.app/
