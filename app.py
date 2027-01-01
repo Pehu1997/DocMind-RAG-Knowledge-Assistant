@@ -28,6 +28,7 @@ def add_pdf(file):
 
 with st.sidebar:
     st.header("Add a document")
+    st.warning("Public demo: uploads are shared with all visitors. Do not upload private files.")
     file = st.file_uploader("Upload a PDF", type="pdf")
     if file and st.button("Process"):
         with st.spinner("Reading and indexing..."):
@@ -62,3 +63,4 @@ if question:
     bot_message = {"role": "assistant", "text": reply, "sources": sources}
     st.session_state.history.append(bot_message)
     show(bot_message)
+
